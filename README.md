@@ -75,9 +75,3 @@ Delete a short link by its slug.
 ### `GET /:slug`
 Redirects to the `targetUrl`. Tracks the click and saves the `userAgent` in the database. Returns `404` if the slug is not found, or `410 Gone` if it has expired.
 
-## Testing
-
-Run unit tests for the service layer:
-```bash
-npm run test
-```
