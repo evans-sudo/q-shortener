@@ -96,7 +96,7 @@ async create(createLinkDto: CreateLinkDto) {
         }),
       ]);
     } catch (error) {
-      this.logger.error(`Failed to track click for slug ${slug}: ${error.message}`);
+      this.logger.error(`Failed to track click for slug ${slug}: ${(error as Error).message}`);
       // Non-blocking: continue redirecting even if analytics fails
     }
 
